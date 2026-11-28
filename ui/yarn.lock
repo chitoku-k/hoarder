@@ -1071,9 +1071,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphql-codegen/near-operation-file-preset@npm:^6.0.1":
-  version: 6.0.1
-  resolution: "@graphql-codegen/near-operation-file-preset@npm:6.0.1"
+"@graphql-codegen/near-operation-file-preset@npm:^6.0.2":
+  version: 6.0.2
+  resolution: "@graphql-codegen/near-operation-file-preset@npm:6.0.2"
   dependencies:
     "@graphql-codegen/add": "npm:^8.0.0"
     "@graphql-codegen/plugin-helpers": "npm:^8.0.0"
@@ -1083,7 +1083,7 @@ __metadata:
     tslib: "npm:^2.8.1"
   peerDependencies:
     graphql: ^16.0.0 || ^17.0.0
-  checksum: 10/f89afbf6ca71dc0259d24136e09bf6a7ef5472ff61a5eee6a734a9661065e31d598316f4c7aa52cf2a889ca2438a9b0bef1eac79807879e6bcfca4213e5a8648
+  checksum: 10/b0b4882c5e21b694d0ca6e4b435eeeebf2404ee1a439f7b7fbb871606b70486f5cdb35273bd2a8ac12759f6f3632c318d424a04fc009392f174e04738e92a3c4
   languageName: node
   linkType: hard
 
@@ -1130,7 +1130,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphql-codegen/typescript-operations@npm:^7.0.0, @graphql-codegen/typescript-operations@npm:^7.0.1":
+"@graphql-codegen/typescript-operations@npm:^7.0.0":
   version: 7.0.1
   resolution: "@graphql-codegen/typescript-operations@npm:7.0.1"
   dependencies:
@@ -1146,6 +1146,25 @@ __metadata:
     graphql-sock:
       optional: true
   checksum: 10/fc3256ca34fb7b8bc9ee5a2166f665eeb0621b421a589806eca6f11bdf3fad65a178fa8c5b80ab1f60137866f1b892f9965dc85a548b4561ccf2e37ed3efd26a
+  languageName: node
+  linkType: hard
+
+"@graphql-codegen/typescript-operations@npm:^7.0.3":
+  version: 7.0.3
+  resolution: "@graphql-codegen/typescript-operations@npm:7.0.3"
+  dependencies:
+    "@graphql-codegen/plugin-helpers": "npm:^8.0.0"
+    "@graphql-codegen/schema-ast": "npm:^7.0.0"
+    "@graphql-codegen/visitor-plugin-common": "npm:^8.0.3"
+    auto-bind: "npm:^5.0.0"
+    tslib: "npm:^2.8.0"
+  peerDependencies:
+    graphql: ^16.0.0 || ^17.0.0
+    graphql-sock: ^1.0.0
+  peerDependenciesMeta:
+    graphql-sock:
+      optional: true
+  checksum: 10/00e58b688bd340a71b016709ddccc5a2376d58e583629c2eb448db98f5fc52360af674098c5dc8b30ea41d756b9a177ebeb0a1c4d470e793a4629bb9a16cd856
   languageName: node
   linkType: hard
 
@@ -1200,6 +1219,26 @@ __metadata:
   peerDependencies:
     graphql: ^16.0.0 || ^17.0.0
   checksum: 10/4cc6554d49639da75534ef34533ad4ff1462999a99e0071efea0cef0134a9bcece850c04555980e7468067ffa8e80eae989d3aeb2c236eb620dddc129ff8aa6e
+  languageName: node
+  linkType: hard
+
+"@graphql-codegen/visitor-plugin-common@npm:^8.0.3":
+  version: 8.0.3
+  resolution: "@graphql-codegen/visitor-plugin-common@npm:8.0.3"
+  dependencies:
+    "@graphql-codegen/plugin-helpers": "npm:^8.0.0"
+    "@graphql-tools/optimize": "npm:^3.0.0"
+    "@graphql-tools/relay-operation-optimizer": "npm:^8.0.2"
+    "@graphql-tools/utils": "npm:^13.0.2"
+    auto-bind: "npm:^5.0.0"
+    change-case-all: "npm:^2.1.0"
+    dependency-graph: "npm:^1.0.0"
+    graphql-tag: "npm:^2.12.7"
+    parse-filepath: "npm:^1.0.2"
+    tslib: "npm:^2.8.0"
+  peerDependencies:
+    graphql: ^16.0.0 || ^17.0.0
+  checksum: 10/3ef79d436c20397060d407c56c9c73b11a3856130a3071f9b9ac49ea047d2b9111de9153c9bef4973f69d9fb927421f82f1c32af79d3763b8e9bc8299ee1aead
   languageName: node
   linkType: hard
 
@@ -5762,10 +5801,10 @@ __metadata:
     "@emotion/styled": "npm:^11.14.1"
     "@fontsource/roboto": "npm:^5.3.0"
     "@graphql-codegen/cli": "npm:^8.0.0"
-    "@graphql-codegen/near-operation-file-preset": "npm:^6.0.1"
+    "@graphql-codegen/near-operation-file-preset": "npm:^6.0.2"
     "@graphql-codegen/typed-document-node": "npm:^8.0.0"
     "@graphql-codegen/typescript": "npm:^7.0.1"
-    "@graphql-codegen/typescript-operations": "npm:^7.0.1"
+    "@graphql-codegen/typescript-operations": "npm:^7.0.3"
     "@graphql-codegen/typescript-resolvers": "npm:^7.0.1"
     "@lifeomic/axios-fetch": "npm:^3.1.0"
     "@mui/icons-material": "npm:^9.5.0"
