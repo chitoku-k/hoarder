@@ -30,7 +30,7 @@ version = "2.4.0"
 features = ["sync"]
 
 [dependencies.normalize-path]
-version = "0.2.2"
+version = "0.2.3"
 
 [dependencies.tokio]
 version = "1.54.1"
