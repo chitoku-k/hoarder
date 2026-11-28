@@ -19,9 +19,20 @@ const configs = defineConfig(
   {
     rules: {
       'jsx-a11y/alt-text': 'off',
-      '@stylistic/array-bracket-spacing': [ 'error', 'always' ],
       '@stylistic/arrow-parens': [ 'error', 'as-needed' ],
       '@stylistic/brace-style': [ 'error', '1tbs' ],
+      '@stylistic/list-style': [
+        'error',
+        {
+          overrides: {
+            '[]': {
+              singleLine: {
+                spacing: 'always',
+              },
+            },
+          },
+        },
+      ],
       '@stylistic/jsx-one-expression-per-line': 'off',
       '@stylistic/jsx-wrap-multilines': [
         'error',

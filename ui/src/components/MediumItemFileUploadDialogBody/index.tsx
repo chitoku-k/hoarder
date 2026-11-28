@@ -258,8 +258,7 @@ const MediumItemFileUploadDialogBody: FunctionComponent<MediumItemFileUploadDial
       const results = await Promise.allSettled(
         replicas.map(replica => isReplica(replica)
           ? Promise.resolve(replica)
-          : processReplicaUpload(medium, replica, observable),
-        ),
+          : processReplicaUpload(medium, replica, observable)),
       )
       const newReplicas: (Replica | ReplicaCreate)[] = []
       for (const [ idx, result ] of results.entries()) {

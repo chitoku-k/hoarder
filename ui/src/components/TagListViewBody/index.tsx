@@ -92,8 +92,7 @@ const TagListViewBody: FunctionComponent<TagListViewBodyProps> = ({
         && column.active === currentColumn.active
         && column.hit?.id === currentColumn.hit?.id
         && column.hitInput === currentColumn.hitInput
-        && columns.reduce((acc, c) => acc + Number(c.selected), 0) === 1
-      ) {
+        && columns.reduce((acc, c) => acc + Number(c.selected), 0) === 1) {
         return columns
       }
 
