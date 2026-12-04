@@ -102,7 +102,7 @@ workspace = true
 workspace = true
 
 [dependencies.anstream]
-version = "1.0.0"
+version = "1.0.1"
 
 [dependencies.anyhow]
 version = "1.0.105"
