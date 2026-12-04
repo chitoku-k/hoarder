@@ -98,7 +98,7 @@ version = "1.4.1"
 features = ["unstable"]
 
 [dev-dependencies.sqlformat]
-version = "0.5.0"
+version = "0.5.1"
 
 [dev-dependencies.test-context]
 version = "0.5.8"
