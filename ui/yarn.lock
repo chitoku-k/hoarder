@@ -5426,7 +5426,7 @@ __metadata:
     react-error-boundary: "npm:^6.1.6"
     react-virtuoso: "npm:^4.18.25"
     rxjs: "npm:^7.8.2"
-    sass: "npm:^1.108.2"
+    sass: "npm:^1.109.0"
     sharp: "npm:^0.35.6"
     strict-uri-encode: "npm:^2.0.0"
     ts-node: "npm:^10.9.2"
@@ -7337,7 +7337,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sass@npm:^1.106.1, sass@npm:^1.108.2":
+"sass@npm:^1.106.1":
   version: 1.108.2
   resolution: "sass@npm:1.108.2"
   dependencies:
@@ -7351,6 +7351,23 @@ __metadata:
   bin:
     sass: sass.js
   checksum: 10/44df98c784b0674281833cfcf516cc4474d9efb4d2d62dd045930b2e42b95326b8aaa0d4f41767aeed2ece51d15167028e7213794886d9aff29c2274356d56ef
+  languageName: node
+  linkType: hard
+
+"sass@npm:^1.109.0":
+  version: 1.109.0
+  resolution: "sass@npm:1.109.0"
+  dependencies:
+    "@parcel/watcher": "npm:^2.4.1"
+    chokidar: "npm:^5.0.0"
+    immutable: "npm:^5.1.5"
+    source-map-js: "npm:>=0.6.2 <2.0.0"
+  dependenciesMeta:
+    "@parcel/watcher":
+      optional: true
+  bin:
+    sass: sass.js
+  checksum: 10/7ad04d771fabe06738d32e865ab6f0c7f35dd93cac29fc5ea2a5ca6ad8f54fcec1612f66f2bb5650cf33bdf679eb654531d193679e3d91d0516d012c14495ac0
   languageName: node
   linkType: hard
 
