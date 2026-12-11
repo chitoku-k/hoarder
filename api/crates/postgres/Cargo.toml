@@ -17,7 +17,7 @@ workspace = true
 version = "0.1.92"
 
 [dependencies.chrono]
-version = "0.4.45"
+version = "0.4.46"
 features = ["clock", "std"]
 default-features = false
 
