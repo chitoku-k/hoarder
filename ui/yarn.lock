@@ -5182,7 +5182,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"graphql-ws@npm:^6.0.6, graphql-ws@npm:^6.4.3":
+"graphql-ws@npm:^6.0.6":
   version: 6.4.3
   resolution: "graphql-ws@npm:6.4.3"
   peerDependencies:
@@ -5198,6 +5198,25 @@ __metadata:
     ws:
       optional: true
   checksum: 10/e29ff0c68842a73a5a97b8a7f36980cc3be6299054234befd052c8fb9e1ff263ba3e855adf6cf6580ebe5da0b7afb35f65bde37fcf41ae188ab7a41fbd5e0360
+  languageName: node
+  linkType: hard
+
+"graphql-ws@npm:^6.5.0":
+  version: 6.5.0
+  resolution: "graphql-ws@npm:6.5.0"
+  peerDependencies:
+    "@fastify/websocket": ^10 || ^11
+    crossws: ~0.3 || ~0.4
+    graphql: ^15.10.1 || ^16 || ^17
+    ws: ^8
+  peerDependenciesMeta:
+    "@fastify/websocket":
+      optional: true
+    crossws:
+      optional: true
+    ws:
+      optional: true
+  checksum: 10/8656744f5b3134f7af55100589bb597fb6ae8ad15ebb6e4a1c6e2b1af567ea7a5bc7a115e320aa8fca6c00fd056eaa4bca700aa13af6bdee8de6a83aee98b83e
   languageName: node
   linkType: hard
 
@@ -5333,7 +5352,7 @@ __metadata:
     eslint: "npm:^9.39.5"
     eslint-config-next: "npm:^16.5.0"
     graphql: "npm:^17.1.0"
-    graphql-ws: "npm:^6.4.3"
+    graphql-ws: "npm:^6.5.0"
     historykana: "npm:^1.0.6"
     image-size: "npm:^2.3.0"
     next: "npm:^16.5.0"
