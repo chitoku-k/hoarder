@@ -777,10 +777,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource/roboto@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "@fontsource/roboto@npm:5.3.0"
-  checksum: 10/d9f968fb239a16acdd3976a106f1ec8b530a6577ea5b1437dbeab3f782b7c189468dbaabdad3b2e68b75d63316bb48e2e905f661dec59a9a9353846eec04d35d
+"@fontsource/roboto@npm:^5.3.1":
+  version: 5.3.1
+  resolution: "@fontsource/roboto@npm:5.3.1"
+  checksum: 10/db3d0eb607a40e14fb02728956feb919eb4ae66cd4d7f1da80ddd922d737a24c615378a4c3ecdda555bada9d35cefcdbafce00069ca37748d9299d41361b547b
   languageName: node
   linkType: hard
 
@@ -5303,7 +5303,7 @@ __metadata:
     "@emotion/cache": "npm:^11.14.0"
     "@emotion/react": "npm:^11.14.0"
     "@emotion/styled": "npm:^11.14.1"
-    "@fontsource/roboto": "npm:^5.3.0"
+    "@fontsource/roboto": "npm:^5.3.1"
     "@graphql-codegen/cli": "npm:^8.0.0"
     "@graphql-codegen/near-operation-file-preset": "npm:^6.0.2"
     "@graphql-codegen/typed-document-node": "npm:^8.0.0"
