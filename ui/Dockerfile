@@ -1,5 +1,5 @@
 # syntax = docker/dockerfile:1
-FROM node:26.14.0-trixie AS base
+FROM node:26.15.0-trixie AS base
 WORKDIR /usr/src
 COPY package.json yarn.lock .yarnrc.yml /usr/src/
 
