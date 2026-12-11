@@ -61,7 +61,7 @@ version = "0.10.3"
 features = ["client-legacy", "tokio"]
 
 [dev-dependencies.hyper-util]
-version = "0.1.21"
+version = "0.1.22"
 features = ["client-legacy"]
 
 [dev-dependencies.indoc]
