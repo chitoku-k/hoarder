@@ -41,7 +41,7 @@ version = "0.1.19"
 features = ["fs"]
 
 [dependencies.tracing]
-version = "0.1.44"
+version = "0.1.45"
 
 [dev-dependencies.icu_locale_core]
 version = "2.4.0"
