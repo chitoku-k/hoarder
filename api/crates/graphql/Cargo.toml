@@ -49,7 +49,7 @@ default-features = false
 workspace = true
 
 [dependencies.ordermap]
-version = "1.2.2"
+version = "1.3.0"
 
 [dependencies.query]
 workspace = true
