@@ -34,7 +34,7 @@ version = "0.4.2"
 version = "9.0.0"
 
 [dependencies.serde]
-version = "1.0.229"
+version = "1.0.230"
 
 [dependencies.socket2]
 version = "0.6.7"

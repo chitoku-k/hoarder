@@ -55,7 +55,7 @@ version = "1.2.2"
 workspace = true
 
 [dependencies.serde]
-version = "1.0.229"
+version = "1.0.230"
 features = ["derive"]
 
 [dependencies.serde_json]

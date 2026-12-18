@@ -34,7 +34,7 @@ version = "2.3.2"
 version = "1.13.2"
 
 [dependencies.serde]
-version = "1.0.229"
+version = "1.0.230"
 features = ["derive"]
 
 [dependencies.strum]
