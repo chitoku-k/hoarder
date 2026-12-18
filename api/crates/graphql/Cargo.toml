@@ -89,7 +89,7 @@ version = "1.29.3"
 workspace = true
 
 [dev-dependencies.indoc]
-version = "2.0.8"
+version = "2.0.9"
 
 [dev-dependencies.mockall]
 version = "0.15.0"
