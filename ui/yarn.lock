@@ -5464,7 +5464,7 @@ __metadata:
     graphql: "npm:^17.1.0"
     graphql-ws: "npm:^6.5.0"
     historykana: "npm:^1.0.6"
-    image-size: "npm:^2.3.0"
+    image-size: "npm:^2.4.0"
     next: "npm:^16.5.3"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
@@ -5551,12 +5551,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"image-size@npm:^2.3.0":
-  version: 2.3.0
-  resolution: "image-size@npm:2.3.0"
+"image-size@npm:^2.4.0":
+  version: 2.4.0
+  resolution: "image-size@npm:2.4.0"
   bin:
     image-size: bin/image-size.js
-  checksum: 10/3f480aa8fec5f0f8cbddf8878b7bf49576220521cd8b8af223fa1be90f9bf9fb852a2c45eeb4f0cbad6ea6d85840661b3563bf5eeadadcfcf05b27e34f418518
+  checksum: 10/4e69c3d7f0fca8cae31a56668575609ae768005fa5edbfcfc42acf88458014eff50d12f1d78fb61f56b2874919b1fc86700efedc93507124662fe1df8e7447ee
   languageName: node
   linkType: hard
 
