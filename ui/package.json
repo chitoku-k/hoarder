@@ -44,7 +44,7 @@
     "graphql-ws": "^6.5.0",
     "historykana": "^1.0.6",
     "image-size": "^2.3.0",
-    "next": "^16.5.1",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-error-boundary": "^6.1.7",
@@ -66,7 +66,7 @@
     "@parcel/watcher": "^2.6.0",
     "@stylistic/eslint-plugin": "^6.1.0",
     "eslint": "^9.39.5",
-    "eslint-config-next": "^16.5.1",
+    "eslint-config-next": "^16.5.3",
     "ts-node": "^10.9.2",
     "typescript-eslint": "^8.75.0",
     "typescript-plugin-css-modules": "^5.3.1"
