@@ -125,10 +125,10 @@ version = "0.7.20"
 features = ["rt"]
 
 [dependencies.tracing]
-version = "0.1.44"
+version = "0.1.45"
 
 [dependencies.tracing-subscriber]
-version = "0.3.23"
+version = "0.3.24"
 features = ["env-filter"]
 
 [target.'cfg(not(target_env = "msvc"))'.dependencies.tikv-jemallocator]

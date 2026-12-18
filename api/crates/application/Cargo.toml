@@ -51,7 +51,7 @@ version = "0.7.1"
 features = ["trace"]
 
 [dependencies.tracing]
-version = "0.1.44"
+version = "0.1.45"
 
 [dev-dependencies.hyper]
 version = "1.13.1"

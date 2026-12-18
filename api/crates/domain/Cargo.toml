@@ -53,7 +53,7 @@ version = "0.7.20"
 features = ["io-util"]
 
 [dependencies.tracing]
-version = "0.1.44"
+version = "0.1.45"
 
 [dependencies.uuid]
 version = "1.29.3"

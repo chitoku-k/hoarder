@@ -74,7 +74,7 @@ version = "0.21.0"
 features = ["postgres"]
 
 [dependencies.tracing]
-version = "0.1.44"
+version = "0.1.45"
 
 [dependencies.tracing-futures]
 version = "0.2.5"
@@ -108,4 +108,4 @@ version = "1.54.2"
 features = ["macros", "rt-multi-thread"]
 
 [dev-dependencies.tracing-subscriber]
-version = "0.3.23"
+version = "0.3.24"

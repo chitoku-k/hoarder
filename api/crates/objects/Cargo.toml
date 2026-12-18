@@ -33,7 +33,7 @@ version = "0.7.20"
 features = ["codec"]
 
 [dependencies.tracing]
-version = "0.1.44"
+version = "0.1.45"
 
 [dev-dependencies.chrono]
 version = "0.4.46"
