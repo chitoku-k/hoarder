@@ -1033,13 +1033,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphql-codegen/typescript-operations@npm:^7.0.4":
-  version: 7.0.4
-  resolution: "@graphql-codegen/typescript-operations@npm:7.0.4"
+"@graphql-codegen/typescript-operations@npm:^7.0.5":
+  version: 7.0.5
+  resolution: "@graphql-codegen/typescript-operations@npm:7.0.5"
   dependencies:
     "@graphql-codegen/plugin-helpers": "npm:^8.0.0"
     "@graphql-codegen/schema-ast": "npm:^7.0.0"
-    "@graphql-codegen/visitor-plugin-common": "npm:^8.0.4"
+    "@graphql-codegen/visitor-plugin-common": "npm:^8.0.5"
     auto-bind: "npm:^5.0.0"
     tslib: "npm:^2.8.0"
   peerDependencies:
@@ -1048,7 +1048,7 @@ __metadata:
   peerDependenciesMeta:
     graphql-sock:
       optional: true
-  checksum: 10/a04639a1344a1a4e02be07ccb02ec2651de75fbded05408ffe72a3ae1fb42819e441dcd19a1b758fbd451f171942f596a2f7ac80cedfc08b2d55973483f0555c
+  checksum: 10/e14018395454c99b647a089b87aedce1ded4ba887815fa018d3d8fd1453108ef30172e9f797b0e668fa4aeec446c4186fd7bb28beab5d4f6354840e77c0a47e3
   languageName: node
   linkType: hard
 
@@ -1086,6 +1086,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@graphql-codegen/typescript@npm:^7.0.2":
+  version: 7.0.2
+  resolution: "@graphql-codegen/typescript@npm:7.0.2"
+  dependencies:
+    "@graphql-codegen/plugin-helpers": "npm:^8.0.0"
+    "@graphql-codegen/schema-ast": "npm:^7.0.0"
+    "@graphql-codegen/visitor-plugin-common": "npm:^8.0.5"
+    auto-bind: "npm:^5.0.0"
+    tslib: "npm:~2.8.0"
+  peerDependencies:
+    graphql: ^16.0.0 || ^17.0.0
+  checksum: 10/ee147e5ab589698c8f6f760e9d71e6550749ad9e093eb101a496d6c46fed51cc6390e4e9c995f9b6c9f80277c56eabe16cb208593017354a155cd07f595acf2e
+  languageName: node
+  linkType: hard
+
 "@graphql-codegen/visitor-plugin-common@npm:^8.0.0, @graphql-codegen/visitor-plugin-common@npm:^8.0.1, @graphql-codegen/visitor-plugin-common@npm:^8.0.2, @graphql-codegen/visitor-plugin-common@npm:^8.0.3":
   version: 8.0.3
   resolution: "@graphql-codegen/visitor-plugin-common@npm:8.0.3"
@@ -1106,9 +1121,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphql-codegen/visitor-plugin-common@npm:^8.0.4":
-  version: 8.0.4
-  resolution: "@graphql-codegen/visitor-plugin-common@npm:8.0.4"
+"@graphql-codegen/visitor-plugin-common@npm:^8.0.5":
+  version: 8.0.5
+  resolution: "@graphql-codegen/visitor-plugin-common@npm:8.0.5"
   dependencies:
     "@graphql-codegen/plugin-helpers": "npm:^8.0.0"
     "@graphql-tools/optimize": "npm:^3.0.0"
@@ -1122,7 +1137,7 @@ __metadata:
     tslib: "npm:^2.8.0"
   peerDependencies:
     graphql: ^16.0.0 || ^17.0.0
-  checksum: 10/60ebc91ffb523867d13be339ce36026fecf32d831d8c59e6641c654096b8e1f11dcaa89f90f59938b9d848ad037ded6fb18554da0bbd14d6fc8d79a3cde05004
+  checksum: 10/c7273bd57af429a193c2acbac0448f70387c77c0e809a5839163e49f127e6e8b7802cb40227eb86932866ee00c64c3cb692323ae4d67f66c5fdd13929f74f5d0
   languageName: node
   linkType: hard
 
@@ -5401,8 +5416,8 @@ __metadata:
     "@graphql-codegen/cli": "npm:^8.0.0"
     "@graphql-codegen/near-operation-file-preset": "npm:^6.0.2"
     "@graphql-codegen/typed-document-node": "npm:^8.0.0"
-    "@graphql-codegen/typescript": "npm:^7.0.1"
-    "@graphql-codegen/typescript-operations": "npm:^7.0.4"
+    "@graphql-codegen/typescript": "npm:^7.0.2"
+    "@graphql-codegen/typescript-operations": "npm:^7.0.5"
     "@graphql-codegen/typescript-resolvers": "npm:^7.0.1"
     "@lifeomic/axios-fetch": "npm:^3.1.0"
     "@mui/icons-material": "npm:^9.6.0"
