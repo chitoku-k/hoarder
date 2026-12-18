@@ -4,13 +4,13 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/build-executable.yml':
-        - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
+        - 'actions-rust-lang/setup-rust-toolchain@v2.0.2'
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
         - 'chitoku-k/actions@master'
         - 'taiki-e/cache-cargo-install-action@v3.0.8'
     '.github/workflows/build-image.yml':
-        - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
+        - 'actions-rust-lang/setup-rust-toolchain@v2.0.2'
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
         - 'chitoku-k/actions@master'
@@ -23,7 +23,7 @@ workflows:
         - 'chitoku-k/actions@master'
         - 'taiki-e/cache-cargo-install-action@v3.0.8'
     '.github/workflows/lint.yml':
-        - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
+        - 'actions-rust-lang/setup-rust-toolchain@v2.0.2'
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.2.0'
         - 'reviewdog/action-eslint@v1.37.0'
@@ -40,16 +40,16 @@ workflows:
         - 'azure/setup-kubectl@v5.2.0'
         - 'chitoku-k/actions@master'
     '.github/workflows/test.yml':
-        - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
+        - 'actions-rust-lang/setup-rust-toolchain@v2.0.2'
         - 'actions/checkout@v7.0.1'
         - 'chitoku-k/actions@master'
     '.github/workflows/update-schema.yml':
-        - 'actions-rust-lang/setup-rust-toolchain@v2.0.1'
+        - 'actions-rust-lang/setup-rust-toolchain@v2.0.2'
         - 'actions/checkout@v7.0.1'
 dependencies:
-    'actions-rust-lang/setup-rust-toolchain@v2.0.1':
-        ref: 'v2.0.1'
-        commit: 'sha1-a188e68d0fd2bd36ad51dccb2b07ba6e75105f30'
+    'actions-rust-lang/setup-rust-toolchain@v2.0.2':
+        ref: 'v2.0.2'
+        commit: 'sha1-3f76200202540b8520e0c156f4476e06c333d410'
         owner_id: 103899579
         repo_id: 482610590
         uses:
