@@ -63,7 +63,7 @@ features = ["serde", "v4"]
 version = "1.0.105"
 
 [dev-dependencies.indoc]
-version = "2.0.8"
+version = "2.0.9"
 
 [dev-dependencies.mockall]
 version = "0.15.0"
