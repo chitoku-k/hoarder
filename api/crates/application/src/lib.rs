@@ -1,5 +1,3 @@
-use std::convert::Infallible;
-
 use axum::{extract::OptionalFromRequestParts, http::request::Parts};
 use headers::{HeaderMapExt, IfMatch, IfModifiedSince, IfNoneMatch};
 
@@ -36,7 +34,7 @@ impl<S> OptionalFromRequestParts<S> for Precondition
 where
     S: Send + Sync,
 {
-    type Rejection = Infallible;
+    type Rejection = !;
 
     async fn from_request_parts(parts: &mut Parts, _state: &S) -> Result<Option<Self>, Self::Rejection> {
         if let Some(if_none_match) = parts.headers.typed_get() {
