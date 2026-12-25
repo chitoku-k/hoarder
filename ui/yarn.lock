@@ -3652,14 +3652,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"axios@npm:^1.22.0":
-  version: 1.22.0
-  resolution: "axios@npm:1.22.0"
+"axios@npm:^1.23.0":
+  version: 1.23.0
+  resolution: "axios@npm:1.23.0"
   dependencies:
     follow-redirects: "npm:^1.16.2"
     form-data: "npm:^4.0.6"
     https-proxy-agent: "npm:^5.0.1"
-  checksum: 10/c846a0246114ee16f2c118e744fbfb4392023f9d9d8a22005ccc8bddfeb5fe319c3f26d42b6f10cd4a91d1eb74e6daa22ecedd1e972b59ffc2e1173a96250c6e
+  checksum: 10/dc49d13781988109b19e2e23ca190f257ff23494c65fd704203d4700892b2e4370aa80e70d1be45afcfe57771aecfb8a82474bc37e18b0c4ef4ada4e7ec63ba9
   languageName: node
   linkType: hard
 
@@ -5454,7 +5454,7 @@ __metadata:
     "@types/react-dom": "npm:^19.3.0"
     "@types/strict-uri-encode": "npm:^2.0.2"
     apollo-upload-client: "npm:^20.0.0"
-    axios: "npm:^1.22.0"
+    axios: "npm:^1.23.0"
     clsx: "npm:^2.1.1"
     date-fns: "npm:^4.4.0"
     deep-equal: "npm:^2.2.3"
