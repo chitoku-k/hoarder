@@ -2391,9 +2391,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mui/x-date-pickers@npm:^9.19.0":
-  version: 9.19.0
-  resolution: "@mui/x-date-pickers@npm:9.19.0"
+"@mui/x-date-pickers@npm:^9.20.0":
+  version: 9.20.0
+  resolution: "@mui/x-date-pickers@npm:9.20.0"
   dependencies:
     "@babel/runtime": "npm:^7.29.7 || ^8.0.0"
     "@mui/utils": "npm:^9.6.0"
@@ -2435,7 +2435,7 @@ __metadata:
       optional: true
     moment-jalaali:
       optional: true
-  checksum: 10/71d5c05da817a3bac389c727692e8283fde175a05edafec82d843584b2e791d02c78cc18ec8988bb4f09d8ba3e41c8aeddb07eec00e869b1ac990575073464e4
+  checksum: 10/dd5c339cb38837a4405f9f6627ee190e4622c401fe7f5da0dd1378c9ec0de4698d384d70058be93bc429a972405f1d178cfe2060085dc46c37e37473f3595630
   languageName: node
   linkType: hard
 
@@ -5444,7 +5444,7 @@ __metadata:
     "@mui/material": "npm:^9.6.0"
     "@mui/material-nextjs": "npm:^9.6.0"
     "@mui/system": "npm:^9.6.0"
-    "@mui/x-date-pickers": "npm:^9.19.0"
+    "@mui/x-date-pickers": "npm:^9.20.0"
     "@parcel/watcher": "npm:^2.6.0"
     "@react-aria/i18n": "npm:^3.13.1"
     "@stylistic/eslint-plugin": "npm:^6.1.0"
