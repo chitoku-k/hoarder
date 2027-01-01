@@ -14,7 +14,7 @@ tls = ["sqlx/tls-native-tls"]
 workspace = true
 
 [dependencies.async-trait]
-version = "0.1.92"
+version = "0.1.96"
 
 [dependencies.chrono]
 version = "0.4.46"
