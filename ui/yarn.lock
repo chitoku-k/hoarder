@@ -5723,7 +5723,7 @@ __metadata:
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
     react-error-boundary: "npm:^6.1.7"
-    react-virtuoso: "npm:^4.18.27"
+    react-virtuoso: "npm:^4.18.28"
     rxjs: "npm:^7.8.2"
     sass: "npm:^2.3.0"
     sharp: "npm:^0.35.6"
@@ -7379,13 +7379,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-virtuoso@npm:^4.18.27":
-  version: 4.18.27
-  resolution: "react-virtuoso@npm:4.18.27"
+"react-virtuoso@npm:^4.18.28":
+  version: 4.18.28
+  resolution: "react-virtuoso@npm:4.18.28"
   peerDependencies:
     react: ">=16 || >=17 || >= 18 || >= 19"
     react-dom: ">=16 || >=17 || >= 18 || >=19"
-  checksum: 10/ca2f1a50978c4047590e36e2f7e8ecaa1f10fedb3b493e0adbe9657e7b04d2ff88265f7b27e2cf52b43c7d65956312b555c8793ec399841e16559fa7dba8d3a6
+  checksum: 10/254739dc27039f39be53a803b0c5f50de3c3ab94d86b4aec97f11f8fae940ffb20a4020c934050b6ee7e2429d31d98be0cad37de754f1e260e051a1a2a3f8997
   languageName: node
   linkType: hard
 
