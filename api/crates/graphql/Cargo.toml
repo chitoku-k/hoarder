@@ -62,7 +62,7 @@ features = ["derive"]
 version = "1.0.158"
 
 [dependencies.thiserror]
-version = "2.0.30"
+version = "2.0.31"
 
 [dependencies.tokio]
 version = "1.55.1"
