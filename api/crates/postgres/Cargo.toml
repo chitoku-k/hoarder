@@ -57,7 +57,7 @@ version = "1.0.230"
 features = ["derive"]
 
 [dependencies.serde_json]
-version = "1.0.157"
+version = "1.0.158"
 
 [dependencies.serde_with]
 version = "3.25.0"
